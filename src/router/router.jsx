@@ -14,6 +14,8 @@ import FormComponent from "../FormComponent";
 import EditPage from "../components/EditPage";
 import PrivateRoute from "../components/PrivateRoute"; // 👈 Import
 import Succe from "../SuccessPage";
+import InteractiveVideoEditor from "../components/editor/InteractiveVideoEditor";
+import InteractiveVideoPlayer from "../components/editor/InteractiveVideoPlayer";
 
 export const RouterComponent = () => {
   return (
@@ -43,6 +45,8 @@ export const RouterComponent = () => {
       <Route path="/edit" element={<EditPage />} />
       <Route path="/login" element={<LoginPage />} />
       <Route path="/success" element={<Succe />} />
+      <Route path="/editor" element={<InteractiveVideoEditor />} />
+      <Route path="/player" element={<InteractiveVideoPlayer />} />
     </Routes>
   );
 };
